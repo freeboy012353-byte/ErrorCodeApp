@@ -1,0 +1,2 @@
+# SheetJS 선택적 설치
+외부 네트워크 차단으로 SheetJS 원본 라이브러리를 확보하지 못했습니다. 기본 앱은 브라우저 내장 ZIP/XML 처리기로 XLSX를 직접 읽습니다(최신 Chrome/Edge/Safari 필요). SheetJS 사용을 필수로 하려면 https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js 에서 정식 파일을 받아 이 폴더에 저장하고 index.html의 module script 앞에 `<script src="lib/xlsx.full.min.js"></script>`를 추가하세요. sw.js의 SHELL 배열에도 './lib/xlsx.full.min.js'를 추가하고 CACHE 이름을 변경하세요. 로더는 XLSX 전역 객체가 존재하면 SheetJS 경로를 사용합니다. 이 경로는 별도 검증 필요합니다.
